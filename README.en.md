@@ -19,6 +19,9 @@ repository.
 - Up to 1080p, with a codec the head unit decodes in hardware — smooth, no stutter.
 - Subtitles (CC button): in your chosen language; if there are none, an automatic
   translation; if that's unavailable too, English. Any track can be picked in the player menu.
+- Chapters: named segments on the seek bar and a list under the video — a tap jumps to the
+  chapter.
+- Videos for a channel's paying members only can be hidden.
 - Like and dislike (when signed in); dislike counts come from an open dislike database.
 - Downloads for watching offline.
 
@@ -28,6 +31,10 @@ repository.
 - The Play/Pause button on the BYD steering wheel (pressing the volume knob) works both on
   screen and in the background.
 - "Sound only" to listen to a video like a podcast, and an equalizer.
+- Loudness levelling: videos and tracks play equally loud, no reaching for the knob (can be
+  turned off in Settings).
+- Minimise the app and a video keeps playing as sound only, without spending traffic on the
+  picture. Settings offer pause or sound with picture instead.
 - When the car starts, the last video or track opens paused, 5 seconds before where you
   stopped.
 
