@@ -12,11 +12,23 @@ repository.
 **[⬇ Download the latest version](../../releases/latest/download/StreamTube.apk)** ·
 [All versions and what's new in each](../../releases)
 
+![Video: big buttons, related videos on the right](screenshots/watch.png)
+
+| Home | Music |
+|---|---|
+| ![Home](screenshots/home.png) | ![Music: jams and new releases](screenshots/music.png) |
+
+Screenshots from a 2560×1440 head unit screen (the interface is in Russian there; English is a setting away).
+
 ## Features
 
 **Video**
 - No ads; sponsor segments inside videos are skipped automatically (SponsorBlock).
-- Up to 1080p, with a codec the head unit decodes in hardware — smooth, no stutter.
+- "Auto" codec: video comes in a codec the head unit decodes in hardware — smooth, no
+  stutter. Up to 1080p; the cap is in Settings.
+- Live streams.
+- A fallback: should YouTube stop serving a video the usual way, the app gets it through the
+  TV client (needs signing in).
 - Subtitles (CC button): in your chosen language; if there are none, an automatic
   translation; if that's unavailable too, English. Any track can be picked in the player menu.
 - Chapters: named segments on the seek bar and a list under the video — a tap jumps to the
@@ -30,7 +42,8 @@ repository.
   back/forward.
 - The Play/Pause button on the BYD steering wheel (pressing the volume knob) works both on
   screen and in the background.
-- "Sound only" to listen to a video like a podcast, and an equalizer.
+- "Sound only" to listen to a video like a podcast, and an equalizer. With YouTube Premium,
+  better sound: about 256 kbit/s instead of 128 (Settings → "Premium sound").
 - Loudness levelling: videos and tracks play equally loud, no reaching for the knob (can be
   turned off in Settings).
 - Minimise the app and a video keeps playing as sound only, without spending traffic on the
@@ -41,6 +54,7 @@ repository.
 **Music**
 - Jams and mixes (endless selections), radio from any track, and a queue that keeps
   loading itself.
+- Charts, genres and moods, new releases.
 
 **Account** (optional)
 - Sign in with a code on your phone; several accounts; subscriptions, history, playlists,
@@ -55,7 +69,7 @@ repository.
 
 | | |
 |---|---|
-| Android | 12 or newer |
+| Android | 10 or newer |
 | CPU | `arm64-v8a` (all modern head units and tablets) |
 | Screen | landscape, 1280×720 or larger |
 | Memory | 3 GB RAM or more |
@@ -96,8 +110,9 @@ Tap Check now in Settings → Updates: it shows what the server answered. If it 
 isn't responding, check the head unit's internet connection.
 
 **A video doesn't start or takes long to load.**
-Wait a few seconds — on a poor connection the app retries by itself. If every video fails,
-check for an update.
+Wait a few seconds — on a poor connection the app retries by itself. If videos often fail to
+start or break off, turn on **Settings → "Play through the local proxy"**. If every video
+fails, check for an update.
 
 **Uninstalling.**
 Like any app: Android Settings → Apps → Stream Tube → Uninstall. History, downloads and the
