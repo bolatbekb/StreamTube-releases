@@ -101,22 +101,38 @@ can't be swapped on the way.
 
 ## FAQ
 
-**"App not installed" when installing over an older version.**
+<details>
+<summary><b>"App not installed" when installing over an older version.</b></summary>
+
 The installed copy is signed with a different key (for example, someone built it themselves).
 Uninstall it and install the APK from here; you'll need to sign in again.
 
-**The update doesn't arrive.**
+</details>
+
+<details>
+<summary><b>The update doesn't arrive.</b></summary>
+
 Tap Check now in Settings → Updates: it shows what the server answered. If it says GitHub
 isn't responding, check the head unit's internet connection.
 
-**A video doesn't start or takes long to load.**
+</details>
+
+<details>
+<summary><b>A video doesn't start or takes long to load.</b></summary>
+
 Wait a few seconds — on a poor connection the app retries by itself. If videos often fail to
 start or break off, turn on **Settings → "Play through the local proxy"**. If every video
 fails, check for an update.
 
-**Uninstalling.**
+</details>
+
+<details>
+<summary><b>Uninstalling.</b></summary>
+
 Like any app: Android Settings → Apps → Stream Tube → Uninstall. History, downloads and the
 sign-in are removed with it.
+
+</details>
 
 ## Privacy
 
